@@ -7,8 +7,8 @@
 <details>
 <summary>最近在做什么？</summary>
 
-- **Tokyo Music**　`C#` `WPF`<br>
-  在 Windows 顶栏查看网易云歌词，暂停播放或切换歌曲。
+- **[Lilith Music Bar](https://github.com/ECHOGC/Lilith-Music-Bar)**　`C#` `WPF`<br>
+  在悬浮岛、Windows 任务栏或 PowerToys 顶栏看网易云歌词、控制播放。
 - **苍月花田**　`SVG` `CSS`<br>
   为 GitHub 主页做的动态横幅，花瓣随风飘落，微光在花间浮动。
 
